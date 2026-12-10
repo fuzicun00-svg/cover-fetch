@@ -1,0 +1,31 @@
+﻿{
+  "miniprogramRoot": "miniprogram/",
+  "appid": "wx0000000000000000",
+  "projectname": "cover-fetch",
+  "libVersion": "3.18.2",
+  "projectPath": "D:\\微信小程序\\cover-fetch",
+  "setting": {
+    "useCompilerModule": false,
+    "urlCheck": false,
+    "es6": true,
+    "postcss": true,
+    "minified": true,
+    "newFeature": true,
+    "lazyCodeLoading": "requiredComponents",
+    "checkInvalidKey": true,
+    "useStaticServer": false,
+    "bundle": false,
+    "useDynamicLib": false,
+    "babelSetting": {
+      "ignore": [],
+      "disablePlugins": [],
+      "presets": []
+    }
+  },
+  "compileType": "miniprogram",
+  "condition": {},
+  "editorSetting": {
+    "tabIndent": "auto",
+    "tabSize": 2
+  }
+}
