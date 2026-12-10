@@ -1,0 +1,36 @@
+﻿# 依赖
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+.lock
+uv.lock
+
+# 环境
+.env
+.env.local
+.env.*.local
+.local/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 系统
+.DS_Store
+Thumbs.db
+
+# 构建
+dist/
+build/
+*.egg-info/
+.pytest_cache/
+
+# 日志
+*.log
+
+# 微信小程序
+miniprogram/node_modules/
+miniprogram/.DS_Store
