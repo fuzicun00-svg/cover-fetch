@@ -1,0 +1,21 @@
+﻿[project]
+name = "cover-fetch"
+version = "0.1.0"
+description = "Extract video, caption, cover, and images from Douyin"
+requires-python = ">=3.9"
+dependencies = [
+    "fastapi==0.109.0",
+    "uvicorn[standard]==0.27.0",
+    "python-dotenv==1.0.0",
+    "httpx==0.26.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest==7.4.4",
+    "pytest-asyncio==0.23.2",
+]
+
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"

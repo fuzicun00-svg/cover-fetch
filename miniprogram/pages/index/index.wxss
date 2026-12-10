@@ -1,0 +1,81 @@
+﻿/**miniprogram/pages/index/index.wxss**/
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40rpx 20rpx;
+  background-color: #f5f5f5;
+  min-height: 100vh;
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 60rpx;
+}
+
+.title {
+  font-size: 48rpx;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 10rpx;
+}
+
+.subtitle {
+  font-size: 28rpx;
+  color: #666;
+}
+
+.form {
+  width: 100%;
+  max-width: 600rpx;
+  display: flex;
+  flex-direction: column;
+  gap: 20rpx;
+}
+
+.input-link {
+  padding: 20rpx;
+  border: 1rpx solid #ddd;
+  border-radius: 8rpx;
+  font-size: 28rpx;
+  background-color: white;
+}
+
+.btn-parse {
+  margin-top: 20rpx;
+}
+
+.error {
+  margin-top: 40rpx;
+  padding: 20rpx;
+  background-color: #fee;
+  border-left: 4rpx solid #f56;
+  border-radius: 4rpx;
+  color: #c33;
+  font-size: 26rpx;
+}
+
+.result {
+  margin-top: 40rpx;
+  padding: 20rpx;
+  background-color: white;
+  border-radius: 8rpx;
+  width: 100%;
+  max-width: 600rpx;
+}
+
+.result-title {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 10rpx;
+  color: #333;
+}
+
+.result-text {
+  display: block;
+  color: #666;
+  font-size: 26rpx;
+  word-break: break-all;
+}

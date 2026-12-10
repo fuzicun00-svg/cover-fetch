@@ -1,0 +1,36 @@
+﻿<!--miniprogram/pages/index/index.wxml-->
+<view class="container">
+  <view class="header">
+    <text class="title">Cover Fetch</text>
+    <text class="subtitle">提取视频、文案、封面、图片</text>
+  </view>
+
+  <view class="form">
+    <input
+      class="input-link"
+      type="text"
+      placeholder="粘贴抖音分享链接或文本"
+      bindinput="onInputLink"
+      value="{{link}}"
+    />
+
+    <button
+      class="btn-parse"
+      type="primary"
+      loading="{{loading}}"
+      disabled="{{loading}}"
+      bindtap="onParseLink"
+    >
+      {{loading ? '解析中...' : '解析链接'}}
+    </button>
+  </view>
+
+  <view wx:if="{{error}}" class="error">
+    <text>{{error}}</text>
+  </view>
+
+  <view wx:if="{{result}}" class="result">
+    <text class="result-title">后端响应：</text>
+    <text class="result-text">{{result}}</text>
+  </view>
+</view>
