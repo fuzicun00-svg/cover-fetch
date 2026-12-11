@@ -1,4 +1,4 @@
-﻿<!--miniprogram/pages/index/index.wxml-->
+<!--miniprogram/pages/index/index.wxml-->
 <view class="container">
   <view class="header">
     <text class="title">Cover Fetch</text>

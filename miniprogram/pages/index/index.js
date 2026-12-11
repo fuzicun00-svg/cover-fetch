@@ -1,4 +1,4 @@
-﻿Page({
+Page({
   data: {
     link: '',
     loading: false,
@@ -35,14 +35,14 @@
       success: (res) => {
         console.log('Ping success:', res)
         this.setData({
-          result: res.data,
+          result: JSON.stringify(res.data, null, 2),
           loading: false
         })
       },
       fail: (err) => {
         console.error('Ping failed:', err)
         this.setData({
-          error: '连接失败：' + err.errMsg,
+          error: '连接失败：' + (err?.errMsg || JSON.stringify(err)),
           loading: false
         })
       }
