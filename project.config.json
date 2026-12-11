@@ -1,0 +1,49 @@
+{
+    "miniprogramRoot": "miniprogram/",
+    "appid": "wx284a526067e27cb1",
+    "projectname": "cover-fetch",
+    "libVersion": "3.18.2",
+    "projectPath": "D:\\微信小程序\\cover-fetch",
+    "setting": {
+        "useCompilerModule": false,
+        "urlCheck": false,
+        "es6": true,
+        "postcss": true,
+        "minified": true,
+        "newFeature": true,
+        "lazyCodeLoading": "requiredComponents",
+        "checkInvalidKey": true,
+        "useStaticServer": false,
+        "bundle": false,
+        "useDynamicLib": false,
+        "babelSetting": {
+            "ignore": [],
+            "disablePlugins": [],
+            "presets": [],
+            "outputPath": ""
+        },
+        "compileWorklet": false,
+        "uglifyFileName": false,
+        "uploadWithSourceMap": true,
+        "enhance": false,
+        "packNpmManually": false,
+        "packNpmRelationList": [],
+        "minifyWXSS": true,
+        "minifyWXML": true,
+        "localPlugins": false,
+        "disableUseStrict": false,
+        "useCompilerPlugins": false,
+        "condition": false
+    },
+    "compileType": "miniprogram",
+    "condition": {},
+    "editorSetting": {
+        "tabIndent": "auto",
+        "tabSize": 2
+    },
+    "simulatorPluginLibVersion": {},
+    "packOptions": {
+        "ignore": [],
+        "include": []
+    }
+}
