@@ -1,4 +1,4 @@
-Page({
+﻿Page({
   data: {
     link: '',
     loading: false,
@@ -30,17 +30,34 @@ Page({
 
     // 调用后端 API
     wx.request({
-      url: 'http://127.0.0.1:8003/ping',
-      method: 'GET',
+      url: 'http://127.0.0.1:8003/commit-gnadd',
+      method: 'POST',
+      data: {
+        link: this.data.link
+      },
       success: (res) => {
-        console.log('Ping success:', res)
+        console.log('Response:', res)
+        console.log('res.data type:', typeof res.data)
+        console.log('res.data content:', res.data)
+        
+        let displayText = res.data
+        if (typeof res.data === 'string') {
+          try {
+            displayText = JSON.stringify(JSON.parse(res.data), null, 2)
+          } catch (e) {
+            displayText = res.data
+          }
+        } else if (typeof res.data === 'object' && res.data !== null) {
+          displayText = JSON.stringify(res.data, null, 2)
+        }
+        
         this.setData({
-          result: JSON.stringify(res.data, null, 2),
+          result: displayText,
           loading: false
         })
       },
       fail: (err) => {
-        console.error('Ping failed:', err)
+        console.error('Request failed:', err)
         this.setData({
           error: '连接失败：' + (err?.errMsg || JSON.stringify(err)),
           loading: false
